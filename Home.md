@@ -18,3 +18,8 @@ Spring security을 활용하여 [travel plan](https://github.com/IF-TG/spring/wi
 스프링 시큐리티는 굉장히 쉽게 OAUTH2를 구현할 수 있도록 되어있다. 다만 요구사항으로 IOS와 통신하기 때문에 REST API에 맞게 구현할 필요가 있었다. 스프링 시큐리티는 사용자가 인증해야 하는 uri를 생성하여 리다이렉트한다. 또한 해당 사용자의 요청 정보를 임시적으로 저장하는 곳에서 세션을 사용한다. 따라서 해당 부분을 적절히 커스텀했다. 
 
  - 자세히 https://github.com/MoonDooo/authentication_server/wiki/Spring-Security-OAuth2-Login
+
+### JWT 발급
+
+OAuth2 인증이 끝나면 사용자 정보를 데이터베이스에 저장해 회원가입하고 JWT를 발급한다. 접근 토큰과 리프레시 토큰을 발급하고 있으며, 리프레시 토큰까지 만료되면 다시 OAuth2 인증이 필요하다. 발급된 jwt는 `travel_plan` 서비스에서 `Header`에 넣어 요청하게 되며 `travel_plan`의 `JwtAuthenticationFilter`를 통해 이 프로젝트의 서버로 jwt를 전송하여 검증 받고 `sub` 즉 데이터베이스 상의 `user` id를 얻는다.
+
