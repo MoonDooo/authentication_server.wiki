@@ -7,7 +7,7 @@ Spring security을 활용하여 [travel plan](https://github.com/IF-TG/spring/wi
 ### OAUTH2LOGIN
 
 <details>
-** <summary>Spring security OAUTH2 LOGIN 구조</summary>**
+ <summary>Spring security OAUTH2 LOGIN 구조</summary>
 
 ![image](https://github.com/MoonDooo/authentication_server/assets/47065431/0cccc13a-d102-40b0-b873-d3a72ae57f34)
 
