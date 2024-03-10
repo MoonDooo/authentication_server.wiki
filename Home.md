@@ -22,4 +22,6 @@ Spring security을 활용하여 [travel plan](https://github.com/IF-TG/spring/wi
 ### JWT 발급
 
 OAuth2 인증이 끝나면 사용자 정보를 데이터베이스에 저장해 회원가입하고 JWT를 발급한다. 접근 토큰과 리프레시 토큰을 발급하고 있으며, 리프레시 토큰까지 만료되면 다시 OAuth2 인증이 필요하다. 발급된 jwt는 `travel_plan` 서비스에서 `Header`에 넣어 요청하게 되며 `travel_plan`의 `JwtAuthenticationFilter`를 통해 이 프로젝트의 서버로 jwt를 전송하여 검증 받고 `sub` 즉 데이터베이스 상의 `user` id를 얻는다.
+ 
+ - 자세히 
 
