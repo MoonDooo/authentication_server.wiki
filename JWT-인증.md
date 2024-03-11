@@ -4,6 +4,8 @@
 
 ### JwtAuthenticationFilter (travel_plan)
 
+https://github.com/IF-TG/spring/wiki/JWT-%EC%9D%B8%EC%A6%9D
+
 ### JwtAuthenticationFilter (authentication_server)
 
 <details>
