@@ -30,4 +30,4 @@ OAuth2 인증이 끝나면 사용자 정보를 데이터베이스에 저장해 �
 발급된 JWT는 `travel_plan`에서 사용되어 이 프로젝트 서버로 `restTemplate`를 사용하여 전달 받는다. 전달 받은 JWT는 `JwtAuthenticationFilter`에서 검증하여 데이터베이스 상의 id를 가져온다. 이때 `travel_plan` 프로젝트의 서버에 해당 user의 id가 데이터베이스에 없다면 id를 저장한다. 즉 `travel_plan`은 `authentication_server`에서의 user에 id만을 저장하며 사용자로부터 추가적으로 `nickname`과 `profileImg`만 저장한다. 또한 로그아웃 기능을 지원하기 위해서 jwt 블랙리스트 필터인 `JwtBlackListFilter`와 토큰을 갱신하기 위한 `JwtRefreshFilter`를 필터로 추가했다.
 
  - **인증** https://github.com/MoonDooo/authentication_server/wiki/JWT-%EC%9D%B8%EC%A6%9D
- - **갱신&삭제** https://github.com/MoonDooo/authentication_server/wiki/JWT-%EC%9D%B8%EC%A6%9D
+ - **갱신&삭제** https://github.com/MoonDooo/authentication_server/wiki/JWT-%EB%B8%94%EB%9E%99%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EB%B0%8F-%EA%B0%B1%EC%8B%A0
