@@ -7,6 +7,7 @@
 <details>
  <summary>CustomAuthenticationSuccessHandler</summary>
 
+```java
 @Slf4j
 @Component
 @RequiredArgsConstructor
@@ -50,6 +51,7 @@ public class CustomAuthenticationSuccessHandler implements AuthenticationSuccess
         }
     }
 }
+```
 
 </details>
 
